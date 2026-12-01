@@ -1,0 +1,6 @@
+Model               Features
+LogisticRegression  14          0.0249
+                    16          0.0257
+XGBoost             14          0.0114
+                    16          0.0116
+Name: Shift_Loss, dtype: float64

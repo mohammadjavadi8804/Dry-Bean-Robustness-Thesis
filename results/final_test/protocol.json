@@ -1,0 +1,85 @@
+{
+  "status": "final_test_completed",
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor4"
+  ],
+  "dataset_sha256": "4b210a50ac2ceafec38d377027266034e2d58a2dff4a5ef44e2152daa216f098",
+  "split_sha256": "025337021a66e4252ca85718c1700db82e6857dda4e3154e68cc96d3a04682fb",
+  "source_notebook_sha256": "da0e1313e0afa266162ea965da8280615d95b32f03e30f8158470813ee518697",
+  "training_rows": 8170,
+  "validation_rows_unused_in_final_fit": 2716,
+  "test_rows": 2725,
+  "xgboost": {
+    "n_estimators": 200,
+    "max_depth": 4,
+    "learning_rate": 0.06,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "objective": "multi:softprob",
+    "eval_metric": "mlogloss",
+    "n_jobs": 2,
+    "random_state": "999+seed"
+  },
+  "logistic_regression": {
+    "C": 0.1,
+    "max_iter": 350,
+    "solver": "newton-cholesky",
+    "imputer": "training median + indicators",
+    "scaler": "training StandardScaler"
+  },
+  "main_repetitions": 10,
+  "shortcut_repetitions": 3,
+  "missingness_rates": [
+    0.1,
+    0.2,
+    0.4
+  ],
+  "main_noise": [
+    0,
+    0.1,
+    0.2
+  ],
+  "noise_tolerance_levels": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "train_mask_seed": "10000+seed",
+  "test_mask_seed": "60000+seed",
+  "noise_seed": "30000+seed",
+  "shortcut_train_seed": "41000+100*seed+int(rate*100)",
+  "shortcut_test_seed": "61000+100*seed+int(rate*100)",
+  "bootstrap": "5000 resamples over paired seeds; conditional on fixed split",
+  "shortcut_caveat": "True test labels are used to simulate linked masks only, not for fitting or hyperparameter selection; separate artificial diagnostic.",
+  "selection_rule": "equal mean CV macro-F1 across 0, 10, 20 percent noise",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}

@@ -1,0 +1,7 @@
+# Versions recorded in the final-test protocol
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+# Matplotlib version recorded in Notebook 14 (not independently logged for final test)
+matplotlib==3.10.0

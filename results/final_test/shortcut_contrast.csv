@@ -1,0 +1,5 @@
+model,rate,contrast
+LogisticRegression,0.2,0.14849730369193756
+LogisticRegression,0.4,0.14539076638963633
+XGBoost,0.2,0.06730904870931957
+XGBoost,0.4,0.06840584106644465

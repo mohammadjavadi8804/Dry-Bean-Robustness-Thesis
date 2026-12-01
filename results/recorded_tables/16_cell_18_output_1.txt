@@ -1,0 +1,6 @@
+                   accuracy  macro_f1
+rate eval_pattern                    
+0.2  decoupled       0.1875    0.1383
+     linked          0.6020    0.5559
+0.4  decoupled       0.1905    0.1434
+     linked          0.5226    0.4641

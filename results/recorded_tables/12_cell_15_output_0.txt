@@ -1,0 +1,6 @@
+               Area  ConvexArea
+Area        1.00000     0.99994
+ConvexArea  0.99994     1.00000
+              Compactness  ShapeFactor3
+Compactness      1.000000      0.998688
+ShapeFactor3     0.998688      1.000000
